@@ -1,0 +1,22 @@
+{
+  "name": "awesome-ai-image-prompts",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "extract:yaml": "bun run scripts/extract-yaml-cases.ts",
+    "extract:markdown": "bun run scripts/extract-markdown-cases.ts",
+    "extract:youmind": "bun run scripts/extract-youmind-prompts.ts",
+    "extract:seedream": "bun run scripts/extract-seedream-prompts.ts",
+    "extract:songguoxs": "bun run scripts/extract-songguoxs-prompts.ts",
+    "extract:all": "bun run extract:yaml && bun run extract:markdown && bun run extract:youmind && bun run extract:seedream && bun run extract:songguoxs",
+    "merge": "bun run scripts/merge-and-dedupe.ts",
+    "build": "bun run extract:all && bun run merge"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}

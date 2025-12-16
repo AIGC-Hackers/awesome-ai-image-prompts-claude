@@ -1,0 +1,2298 @@
+[
+  {
+    "id": "zho-nano-banana-1",
+    "title": "出圈/火的用法：图片变手办/手办视频",
+    "prompt": "turn this photo into a character figure. Behind it, place a box with the character’s image printed on it, and a computer showing the Blender modeling process on its screen. In front of the box, add a round plastic base with the character figure standing on it. set the scene indoors if possible",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "video",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "character",
+      "scene",
+      "merchandise",
+      "marketing"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://github.com/ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-2",
+    "title": "名人/指定人物（上传图片）超写实照片级生成",
+    "prompt": "画面采用中景近乎半身的构图，镜头与人物几乎平视，但透视感强烈，但因为主体微微前倾，视觉上产生一种略带俯视感的压缩效果，让观者与模特之间的距离显得亲密而直接。人物微微抬头冲向镜头，有种拽姐的感觉。闪光灯从正面偏左上方打来，制造出硬朗的高光与深重阴影——墨镜镜片上有明显高光反射，人物后方墙面出现淡淡的投影，整体呈现典型的“直闪”质感：颗粒感轻微，可见胶片风格或高感光度数码拍摄的粗粝纹理。人物面部稍稍有点过度曝光\n\n色彩基调以低饱和的中性色为主：黑色的宽肩丝绒西装外套占据画面最大面积，面料似乎是丝绒，带有细腻的绒面纹路；内搭的黑色丝绸吊带（搬运不标出处死妈）。模特下装是黑色超短裙和薄透质感的连裤袜。背景左侧堆放的墨绿色与咖色棒球帽、右侧叠放的亮蓝色夹克及黑色头盔等杂物，在柔和阴影中提供了点缀色，同时强调了拍摄的后台或休息室氛围。\n\n人物【XXX】动作及神态具有强烈的街头时尚感：她双膝交叠坐在台面边缘，双手随意撑在身侧，身体前倾，给人一种随性却掌控全场的姿态。面部表情淡漠而自信——厚涂的裸色哑光唇膏、挺拔的鼻梁和高光额头在镜片下仍然清晰；宽大的方形黑色太阳镜遮住了双眼，却因为镜框外缘锋利的斜切角度，进一步强化了“冷面”气场。发型为高束的高马尾，碎发自然散落，在硬光照射下呈现金棕色高光，增加了几分随意的性感。\n\n整体观感是一幅带有九十年代街拍影像感的时装速写：粗颗粒、直闪、低饱和配色与夸张的廓形外套共同营造出怀旧却前卫的潮流态度。右下角带有相机时间戳：2001 05 14",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "multi",
+    "categories": [
+      "photo-realistic",
+      "portrait",
+      "background-change"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1957754813585977533",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/0a0fd607-66c4-4993-bd10-fe3f1b734ef0",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-3",
+    "title": "指定人物短视频：人像特征保持 + 切换视角 + veo3 首尾帧",
+    "prompt": "change the Camera anglo a high-angled selfie perspective looking down at the woman, while preserving her exact facial features, expression, and clothing, Maintain the same living room interior background with the sofa, natural lighting, and overall photographic composition and style.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "video",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "portrait",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1958194019223187870",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-4",
+    "title": "建筑图转模型/建模",
+    "prompt": "convert this photo into a architecture model. Behind the model, there should be a cardboard box with an image of the architecture from the photo on it. There should also be a computer, with the content on the computer screen showing the Blender modeling process of the figurine. In front of the cardboard box, place a cardstock and put the architecture model from the photo I provided on it. I hope the PVC material can be clearly presented. It would be even better if the background is indoors.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "architecture",
+      "card"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1958752034791809071",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/f78a58fe-87c3-4473-b929-9c1db31b205e",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-5",
+    "title": "连续编辑 + 物体组合 + 背景设计",
+    "prompt": "图一人物背上图二 logo 的斜挎包",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "multi",
+    "categories": [
+      "portrait",
+      "background-change"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960382829852082269",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/8ce14b2a-69eb-45e5-8a61-3a78ba42c840",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-6",
+    "title": "高清修复",
+    "prompt": "Enhance this image to high resolution",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "en",
+    "categories": [
+      "upscale"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960398697424142518",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/e05b8092-b2ce-4f20-b9d1-a40a28c1da6f",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-7",
+    "title": "商品广告短片：指定人物 + 商品",
+    "prompt": "模特拿着香水｜The model is holding a perfume",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "video",
+    "language": "multi",
+    "categories": [
+      "portrait",
+      "product",
+      "marketing"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960411819929166108",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-8",
+    "title": "人群中分离指定模糊人物 + 高清生成：",
+    "prompt": "Separate the person inside the green box and turn it into a high-definition single-person photo",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "portrait",
+      "upscale"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960642723456934071",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/5e9afd1c-82ca-4e70-a90d-23bed8794531",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-9",
+    "title": "️⃣ 图转线稿 + 色卡上色",
+    "prompt": "准确使用色卡为图二人物上色",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "sketch",
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960652077891510752",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/6052b039-48cd-41e7-afa8-71a297a33b1f",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-10",
+    "title": "️⃣ 一句话生成一套角色设定/故事书",
+    "prompt": "为我生成人物的角色设定（Character Design）\n\n比例设定（不同身高对比、头身比等）\n\n三视图（正面、侧面、背面）\n\n表情设定（Expression Sheet） \n\n动作设定（Pose Sheet） → 各种常见姿势\n\n服装设定（Costume Design）",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "multi",
+    "categories": [
+      "portrait",
+      "character"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960669234276753542",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/0b1e156d-c461-42cd-9c11-a23643475993",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-11",
+    "title": "️⃣ 虚实结合/跨次元：插画人物探店",
+    "prompt": "在图中加上一对情侣坐在座位上开心的喝咖啡和交谈，人物都是粗线稿可爱插画风格",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "illustration",
+      "sketch",
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960682436867580149",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/fa56c1ed-7b9c-4092-8c23-26ac18c65014",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-12",
+    "title": "️⃣ 指定人物 + 设计 实景体验/效果图",
+    "prompt": "把人物换成图二人物，沙发换成图三沙发，配色换成橙色，文字换成“Z”",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "portrait",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960737047297319055",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/7450b369-c961-423e-9121-b6beb881b3c6",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-13",
+    "title": "️⃣ 精准替换视频人物",
+    "prompt": "把左边第二位人物换成希斯莱杰小丑/上传照片人物",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "video",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960939326961017303",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-14",
+    "title": "️⃣ 动漫转真人（接近 1:1 还原）",
+    "prompt": "Generate a highly detailed photo of a girl cosplaying this illustration, at Comiket. Exactly replicate the same pose, body posture, hand gestures, facial expression, and camera framing as in the original illustration. Keep the same angle, perspective, and composition, without any deviation",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "anime",
+      "illustration"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1960960372078469426",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/6d6f82ff-f18f-40f8-b16d-b6d2c03bae8e",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-15",
+    "title": "️⃣ 高质量摄影：指定人物 + 高质量姿势参考",
+    "prompt": "图一人物换成图二姿势，专业摄影棚拍摄",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961024423596872184",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/c1a845af-88d4-4510-80e8-6f19c6407718",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-16",
+    "title": "️⃣ 图片转人偶玩具",
+    "prompt": "Transform the the person in the photo into an action figure, styled after [CHARACTER_NAME] from [SOURCE / CONTEXT]. \nNext to the figure, display the accessories including [ITEM_1], [ITEM_2], and [ITEM_3]. \nOn the top of the toy box, write \"[BOX_LABEL_TOP]\", and underneath it, \"[BOX_LABEL_BOTTOM]\". \nPlace the box in a [BACKGROUND_SETTING] environment. \nVisualize this in a highly realistic way with attention to fine details.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "character",
+      "merchandise",
+      "style-transfer",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961380347977044445",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/15374566-a3b1-42ea-b5f5-54480cee523f",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-17",
+    "title": "️⃣ 图片转 Funko Pop 公仔",
+    "prompt": "Transform the person in the photo into the style of a Funko Pop figure packaging box, presented in an isometric perspective. Label the packaging with the title 'ZHOGUE'. Inside the box, showcase the figure based on the person in the photo, accompanied by their essential items (such as cosmetics, bags, or others). Next to the box, also display the actual figure itself outside of the packaging, rendered in a realistic and lifelike style.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "merchandise",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961390556875297202",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/0ffe62be-0e7a-46d2-9f75-b047cca5fd76",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-18",
+    "title": "️⃣ 图片转乐高",
+    "prompt": "Transform the person in the photo into the style of a LEGO minifigure packaging box, presented in an isometric perspective. Label the packaging with the title 'ZHOGUE'. Inside the box, showcase the LEGO minifigure based on the person in the photo, accompanied by their essential items (such as cosmetics, bags, or others) as LEGO accessories. Next to the box, also display the actual LEGO minifigure itself outside of the packaging, rendered in a realistic and lifelike style.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "merchandise",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961395526198595771",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/db4dce7e-f3df-4001-b792-909d3f862639",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-19",
+    "title": "️⃣ 图片转针织玩偶",
+    "prompt": "A close-up, professionally composed photograph showing a handmade crocheted yarn doll being gently held in both hands. The doll has a rounded shape and an adorable chibi-style appearance, with vivid color contrasts and rich details. The hands holding the doll appear natural and tender, with clearly visible finger posture, and the skin texture and light-shadow transitions look soft and realistic, conveying a warm, tangible touch. The background is slightly blurred, depicting an indoor setting with a warm wooden tabletop and natural light streaming in through a window, creating a cozy and intimate atmosphere. The overall image conveys a sense of exquisite craftsmanship and a cherished, heartwarming emotion.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "3d-render",
+      "photo-realistic",
+      "merchandise",
+      "marketing",
+      "ui-design",
+      "style-transfer",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961401243269542049",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/55e1b0be-1edd-4f33-9867-cc6d20723059",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-20",
+    "title": "️⃣ 图片转芭比娃娃",
+    "prompt": "Transform the person in the photo into the style of a Barbie doll packaging box, presented in an isometric perspective. Label the packaging with the title 'ZHOGUE'. Inside the box, showcase the Barbie doll version of the person from the photo, accompanied by their essential items (such as cosmetics, bags, or others) designed as stylish Barbie accessories. Next to the box, also display the actual Barbie doll itself outside of the packaging, rendered in a realistic and lifelike style, resembling official Barbie promotional renders",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "merchandise",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961403360726409293",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/b95825f7-e9a4-4406-9fb6-093d8da1c000",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-21",
+    "title": "️⃣ 万物变高达",
+    "prompt": "Transform the person in the photo into the style of a Gundam model kit packaging box, presented in an isometric perspective. Label the packaging with the title 'ZHOGUE'. Inside the box, showcase a Gundam-style mecha version of the person from the photo, accompanied by their essential items (such as cosmetics, bags, or others) redesigned as futuristic mecha accessories. The packaging should resemble authentic Gunpla boxes, with technical illustrations, instruction-manual style details, and sci-fi typography. Next to the box, also display the actual Gundam-style mecha figure itself outside of the packaging, rendered in a realistic and lifelike style, similar to official Bandai promotional renders.",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "illustration",
+      "merchandise",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961412823340265509",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/a0a2f0af-26d0-445c-ba9d-f2481812e09d",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-22",
+    "title": "️⃣ 赛博生娃？！两张人脸生成孩子脸",
+    "prompt": "生成图中两人物所生孩子的样子，专业摄影",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961450858643952131",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/f4d68a17-9d54-4cbe-b8b0-d4917463a3fc",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-23",
+    "title": "️⃣ 产品设计图转真实效果/渲染",
+    "prompt": "turn this illustration of a perfume into a realistic version, Frosted glass bottle with a marble cap",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "illustration",
+      "product"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961461774693388346",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/783be09e-e3a5-4afb-874d-0216fb3709ac",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-24",
+    "title": "️⃣ 随手拍秒变专业摄影大片？！Nano-Banana 拯救你的废片！",
+    "prompt": "Transform the person in the photo into highly stylized ultra-realistic portrait, with sharp facial features and flawless fair skin, standing confidently against a bold green gradient background. Dramatic, cinematic lighting highlights her facial structure, evoking the look of a luxury fashion magazine cover. Editorial photography style, high-detail, 4K resolution, symmetrical composition, minimalistic background",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "portrait",
+      "marketing",
+      "style-transfer"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961675915429384629",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/620542d4-f645-4a70-af13-53557b77b806",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-25",
+    "title": "️⃣ 光影参考",
+    "prompt": "图一换成图二打光，专业摄影",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961754299769426078",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/e9536f56-1b62-4fc2-b375-9c97544b0171",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-26",
+    "title": "️⃣ 使用光影人偶做打光参考",
+    "prompt": "图一人物变成图二光影，深色为暗",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961779457372602725",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/4848153b-72b4-4011-93eb-0c539620639e",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-27",
+    "title": "️⃣ 生成绘画/渲染过程四宫格",
+    "prompt": "把图一变成图二那样的四宫格，从草图逐渐到上色渲染",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961766001160372454",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/9559b463-d192-4f6f-9b1d-889e8cbef73b",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-28",
+    "title": "️⃣ 一句话 照片变插画 还附带绘画过程",
+    "prompt": "为人物生成绘画过程四宫格，第一步：线稿，第二步平铺颜色，第三步：增加阴影，第四步：细化成型。不要文字",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "illustration",
+      "sketch",
+      "portrait",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961772524611768452",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/29ac3be3-dce9-45e2-b9d7-329d0f675064",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-29",
+    "title": "️⃣ 脸型参考/控制，秒变卡通形象",
+    "prompt": "图一人物按照图二的脸型设计为q版形象",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "3d-render",
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1961802767493939632",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/737bc511-d0d2-42bb-899c-c837b5219174",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-30",
+    "title": "️⃣ 一句咒语任何风格变写实",
+    "prompt": "turn this illustration into realistic version",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "en",
+    "categories": [
+      "photo-realistic",
+      "illustration"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962481046827725249",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/c96bf7dd-ad3c-44a3-a399-9a6e496a053f",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-31",
+    "title": "️⃣ 曲面屏贴图",
+    "prompt": "把图一放在图二大屏幕上，撑满整个屏幕",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962489533980873108",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/1d3f44a8-6a39-46fa-a700-f4ec73fc67aa",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-32",
+    "title": "️⃣ 直接为图片中的曲面大屏生成 指定的 “裸眼 3D” 内容",
+    "prompt": "为大屏幕上换上裸眼 3D 猫猫",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "3d-render"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962518539161706564",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/7f244b25-02e5-479e-9f5f-2f86a449e3de",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-33",
+    "title": "️⃣ 任意图片（明星/动漫）变挂件挂在自己/女朋友包包上！",
+    "prompt": "把这张照片变成一个可爱挂件/亚克力材质的扁平钥匙扣/橡胶材质的扁平钥匙扣 挂在 lv 包包/图二照片的包包上",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "anime"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962514702925488497",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/ad6ff7e4-6e44-4a8c-9840-6661575ef740",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-34",
+    "title": "️⃣ 叠加指定 材质质感/效果",
+    "prompt": "为图一照片叠加上图二玻璃的效果",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962520937011855793",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/c844cba2-8b34-4c4f-9aff-22c43910cc2b",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-35",
+    "title": "️⃣ 照片变娃娃",
+    "prompt": "把这张照片变成一个可爱玩偶",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "merchandise"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962536210762723701",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/c30321fd-5610-474c-a0eb-e2ca55a9fb79",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-36",
+    "title": "️⃣ 产品包装贴合",
+    "prompt": "把图一贴在图二易拉罐上，并放在极简设计的布景中，专业摄影",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "product"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962763864875167971",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/6022f5aa-6ec0-4380-91c7-aa2412dfd70f",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-37",
+    "title": "️⃣ 把指定图片贴在大阶梯上",
+    "prompt": "把图一海报贴在图二的大阶梯上",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "poster"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962770899817697391",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/e56fb2dd-6327-42f6-a810-71f506acae26",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-38",
+    "title": "️⃣ 虚拟试妆？！化指定妆面",
+    "prompt": "为图一人物化上图二的妆，还保持图一的姿势",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962778069242126824",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/84734fcb-7bf8-4447-81d9-996e99c662db",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-39",
+    "title": "️⃣ 妆面分析 + 优化建议！",
+    "prompt": "Analyze this image. Use red pen to denote where you can improve",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "en",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962784384693739621",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/8194cd70-2f4a-4825-a662-a74d886cb5bd",
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-40",
+    "title": "️⃣ 工业设计 手绘 秒变 实景效果",
+    "prompt": "turn this photo into realistic version, with light brown leather, put into a Minimalism museum",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "en",
+    "categories": [
+      "photo-realistic"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962846468294979839",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.859Z"
+  },
+  {
+    "id": "zho-nano-banana-41",
+    "title": "️⃣ 工业设计套图：马克笔、水彩、分析图、渲染图",
+    "prompt": "turn this photo into 马克笔画/水彩画/diagram",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "multi",
+    "categories": [
+      "photo-realistic",
+      "watercolor"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1962873976528699495",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/bdb4ef91-225f-474b-a924-4754153df404",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.860Z"
+  },
+  {
+    "id": "zho-nano-banana-42",
+    "title": "️⃣ 表情准确参考！动漫、真人都没问题！",
+    "prompt": "图一人物参考/换成图二人物的表情",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "anime",
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1963156830458085674",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/3710652d-6adc-4837-bb4b-02ae3d360a8e",
+    "updatedAt": "2025-12-05T15:14:06.860Z"
+  },
+  {
+    "id": "zho-nano-banana-43",
+    "title": "️⃣ 动物拟人表情",
+    "prompt": "把图二猫咪变成图一人物那样的表情",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1963160505830510865",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/9981b0d9-abe9-4ad3-9ba6-114756bd65bf",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.860Z"
+  },
+  {
+    "id": "zho-nano-banana-44",
+    "title": "️⃣ 绝美卡片设计",
+    "prompt": "按照我的图一名片设计稿的构图和质感，为我的图二人物生成卡片\n\n卡片右上角为可爱卡通形象，突出于卡片\n\nname: Nani\nOccupation：artist\nCompany：zano-banana\nTelephone：82732691",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "multi",
+    "categories": [
+      "portrait",
+      "card"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1963195443153616902",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/fbd5739f-0082-4af0-acfd-0811d16be22e",
+    "updatedAt": "2025-12-05T15:14:06.860Z"
+  },
+  {
+    "id": "zho-nano-banana-45",
+    "title": "️⃣ 多人物插画集",
+    "prompt": "把前四个人物都变成图五那样的 黑白 极简风插画，人物要可爱并保持各自特点，并为每个人物配上合适的小道具，线条要优美，头发部分像图五那样为黑色块，并在一张图里",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "illustration",
+      "portrait"
+    ],
+    "author": {
+      "name": "ZHO_ZHO_ZHO",
+      "handle": "@ZHO_ZHO_ZHO",
+      "url": "https://x.com/ZHO_ZHO_ZHO"
+    },
+    "sources": [
+      {
+        "repo": "ZHO-ZHO-ZHO/ZHO-nano-banana-Creation",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1963499861908836507",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "coverImage": "https://github.com/user-attachments/assets/176078dd-04f6-421b-b7f9-4507fb44b2c2",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.860Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-1",
+    "title": "角色一致性与口型准确性",
+    "prompt": "请绘制一张四宫格图片，四张图依次表现同一位戴着斗笠的年轻男子分别发音「我」「上」「早」「八」，人物外貌保持一致，口型准确对应每个字的发音，整体风格统一，16:9，4K",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "portrait",
+      "character"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719889.png",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-2",
+    "title": "漫画上色与翻译",
+    "prompt": "将图片上的文字翻译为中文，并上色，其他不变",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "anime",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719131.png",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-3",
+    "title": "国际化海报翻译与重排",
+    "prompt": "将英文海报中的英文翻译成中文。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "poster"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719266.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-4",
+    "title": "复杂UI界面复刻（聊天记录）",
+    "prompt": "生成两张竖版的微信群聊天界面截图，群成员正在讨论 Nano Banana Pro 的发布。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "multi",
+    "categories": [
+      "ui-design"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719642.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-5",
+    "title": "长文本与古画风格结合",
+    "prompt": "生成一幅 4K 古画，画上写着：明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719856.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-6",
+    "title": "IP角色融合创作",
+    "prompt": "哆啦A梦和李白在月下对酌。圆月高悬，古代亭台楼阁，哆啦A梦穿着唐朝服饰，李白持酒壶，石桌上摆着酒具，仙气飘飘，中日混合画风，精致细节",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "zh",
+    "categories": [
+      "character"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719241.png",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-7",
+    "title": "搜索增强：实时信息可视化（行程规划）",
+    "prompt": "生成一张可视化的图片，展示在广州旅游的 2 天行程。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211719795.png",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-8",
+    "title": "搜索增强：实时信息可视化（天气信息图）",
+    "prompt": "搜索广州实时天气信息，制作一幅中文波普艺术风格的信息图，4:3",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211720294.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-9",
+    "title": "搜索增强：实时天气UI设计",
+    "prompt": "帮我搜索现在（20251120）北京的天气信息，并且将其放在一个天气UI设计稿中",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "ui-design"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740561.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-10",
+    "title": "搜索增强与图像编辑结合",
+    "prompt": "搜索北京市今天（202511120）的天气和一条正能量的早间新闻。将我的照片转换成'美式复古海报'风格。在海报顶部用巨大的艺术字写上今天的日期（中文），底部用报纸排版风格写上那条新闻的摘要和今天的天气提示。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "poster"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740241.png",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-11",
+    "title": "多语言手账创作",
+    "prompt": "帮我生成一张拼贴手帐风格的广西旅游笔记，上面记录着自己的行程以及路上的照片等，文字有中文、韩语和英语。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740100.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-12",
+    "title": "多图输入与手写日记风格",
+    "prompt": "模拟在一张略带纹理的纸张上（米黄色或者浅棕色）手写的关于今天的日记。所有的图片以拼贴画风格放在一页日记上，保证图片与原图一致包含以下元素：用手写字体描述今天做了什么，以及一两句吸引人的标语或简介，包含几张图片的介绍，用红色笔迹或其他亮色圈出或用箭头指向特别推荐的地点或活动。穿插一些与图片特色相关的简单涂鸦式小图画，写着当前的日期和北京的天气，并添加一个图 4 手绘角色形象。整体感觉要像一份由热爱生活的作者精心制作的、生动有趣的个人日记。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "zh",
+    "categories": [
+      "character",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740825.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-13",
+    "title": "中文字体设计",
+    "prompt": "（示例为多种字体设计提示词的综合效果展示）",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740992.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-14",
+    "title": "产品海报设计（单图）",
+    "prompt": "为这款米色皮革手机壳设计产品海报。手机壳侧立放置的超近景特写，清晰展现素皮细腻纹理与橙色金属镜头圈的撞色质感，背部吸附同色系磁吸卡包。米色背景，周围缭绕棕色透明轻纱，搭配几株蕨类植物、沉香枯木与两支铃兰作为前景点缀。4K超清画面质感。静物摄影，昏暗氛围，光线追踪，高级柔光。海报上方文案标题：\"AATTT STUDIO\"，极细衬线字体。页面下方小字：\"素皮 | 磁吸 | 极简\"。艺术签角标：\"AATTT | Design\"。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "multi",
+    "categories": [
+      "product",
+      "poster",
+      "background-change",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740269.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-15",
+    "title": "产品海报设计（多图）",
+    "prompt": "为这两个香薰产品设计产品海报。两个香薰放在一起的超近景特写，质感清晰。米色背景，周围棕色透明轻纱，蕨类植物，沉香枯木，两支铃兰。4K超清画面质感。静物摄影，昏暗氛围，光线追踪。海报上方文案标题：\"昆仑煮雪\"，极细文字。页面下方小字：\"沉香|铃兰|草本\"。艺术签角标：\"观夏|to summer\"。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "multi",
+    "categories": [
+      "product",
+      "poster",
+      "background-change",
+      "text-rendering"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740031.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-16",
+    "title": "产品场景渲染",
+    "prompt": "帮我将这个香薰放在符合设计风格的室内，大师级摄影，特写镜头",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "product",
+      "scene"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740567.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-17",
+    "title": "多物品场景融合",
+    "prompt": "将这些家具融洽的放到一个房间中",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "zh",
+    "categories": [
+      "scene"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740721.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-18",
+    "title": "人像精细编辑与美颜",
+    "prompt": "轻度美颜、瘦脸，发型替换为美式前刺，发际线前移，眼镜更换为墨镜",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740959.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-19",
+    "title": "IP版权内容生成（跨文化融合）",
+    "prompt": "杰瑞鼠身披《大闹天宫》动画版标志性的鹅黄色虎皮裙、大红披风和金甲，头戴凤翅紫金冠，手持金箍棒，面部表情夸张而神气，背景是天宫的亭台楼阁或花果山水帘洞，整个画面都将严格遵循上海美术电影制片厂《大闹天宫》的经典画风，色彩浓烈，线条流畅，充满浓郁的中国传统水墨和工笔重彩韵味。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "multi-image",
+    "language": "zh",
+    "categories": [
+      "background-change"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740823.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-20",
+    "title": "IP版权内容生成（关系图）",
+    "prompt": "一张手帐风格图片，上面画着电视剧权力的游戏的人物关系和势力关系图，人物有头像",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "portrait"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740621.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-21",
+    "title": "IP版权内容生成（游戏截图）",
+    "prompt": "3D写实风格的宝可梦主题MMO游戏截图",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "multi",
+    "categories": [
+      "3d-render",
+      "photo-realistic"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740038.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-22",
+    "title": "白模上色与渲染",
+    "prompt": "为这张手办完成材质添加和上色，同时将周围环境变为符合角色设定的环境",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "character",
+      "merchandise"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740819.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-23",
+    "title": "漫画翻译与上色（复杂场景）",
+    "prompt": "（示例为对复杂海贼王漫画页进行翻译和上色）",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "anime",
+      "scene"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740983.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-24",
+    "title": "酸性设计/Y2K风格海报转换",
+    "prompt": "请分析我上传的这张照片，并将其转换成一张现代风格的平面设计海报。主体处理：首先，将主体从原始背景中精确地抠出来，作为海报的核心主体。背景改造：将原始背景替换为一个抽象的、具有毛玻璃质感的背景。核心构图：在主体的后面，添加一个醒目的纯色矩形色块。风格统一：确保整个海报的风格是Y2K美学或酸性设计。",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "editing",
+    "language": "zh",
+    "categories": [
+      "poster",
+      "background-change"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740806.jpeg",
+    "inputs": [
+      {
+        "role": "edit-target",
+        "description": "输入图片",
+        "required": true
+      }
+    ],
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-25",
+    "title": "UI设计风格迁移",
+    "prompt": "模仿这个设计稿的风格和关键元素表现形式，帮我生成一个天气应用的UI设计稿",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "ui-design"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211740851.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-26",
+    "title": "超长文本古风画卷",
+    "prompt": "在画面上方有一张长长的画卷上用潇洒的书法写着一整首白居易的《琵琶行》内容是\"浔阳江头夜送客，枫叶荻花秋瑟瑟...座中泣下谁最多？江州司马青衫湿。\"，同时下方用中国水墨画风格画上这首诗对应的画面",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "other"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211742741.jpeg",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  },
+  {
+    "id": "xianyu-nanobananapro-27",
+    "title": "微信群聊UI复刻（甄嬛传版）",
+    "prompt": "生成一张微信手机聊天界面截图，严格按照微信的界面UI和排版方式，左侧对话气泡是灰色，右侧对话气泡是绿色，右侧是甄嬛的角色在讲话。群聊名称：紫禁城吃瓜群 聊天内容：...",
+    "models": [
+      "nano-banana-pro"
+    ],
+    "taskType": "generation",
+    "language": "zh",
+    "categories": [
+      "character",
+      "ui-design"
+    ],
+    "author": {
+      "name": "xianyu110",
+      "handle": "@xianyu110",
+      "url": "https://github.com/xianyu110"
+    },
+    "sources": [
+      {
+        "repo": "xianyu110/awesome-nanobananapro-prompts",
+        "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+        "license": "MIT"
+      }
+    ],
+    "coverImage": "https://maynor123-1301929665.cos.ap-guangzhou.myqcloud.com/202511211742790.png",
+    "updatedAt": "2025-12-05T15:14:06.862Z"
+  }
+]

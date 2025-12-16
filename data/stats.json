@@ -1,0 +1,51 @@
+{
+  "total": 1268,
+  "byModel": {
+    "nano-banana-pro": 220,
+    "gpt-4o": 937,
+    "seedream-4": 111
+  },
+  "byCategory": {
+    "marketing": 643,
+    "photo-realistic": 577,
+    "style-transfer": 529,
+    "text-rendering": 469,
+    "portrait": 345,
+    "scene": 270,
+    "3d-render": 258,
+    "illustration": 233,
+    "poster": 171,
+    "anime": 140,
+    "other": 119,
+    "ui-design": 112,
+    "merchandise": 69,
+    "meme": 54,
+    "architecture": 43,
+    "food": 35,
+    "animal": 34,
+    "product": 32,
+    "character": 31,
+    "pixel-art": 19,
+    "watercolor": 16,
+    "card": 16,
+    "infographic": 13,
+    "background-change": 6,
+    "sketch": 5,
+    "upscale": 5,
+    "social-media": 2
+  },
+  "byTaskType": {
+    "editing": 33,
+    "generation": 627,
+    "video": 14,
+    "reference": 587,
+    "multi-image": 7
+  },
+  "byLanguage": {
+    "zh": 264,
+    "en": 831,
+    "multi": 156,
+    "ja": 16,
+    "de": 1
+  }
+}
